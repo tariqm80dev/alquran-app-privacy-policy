@@ -1,329 +1,383 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Al-Quran</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Privacy Policy – Al-Quran</title>
 
   <style>
     :root {
-      --bg: #fafafa;
-      --fg: #1a1a1a;
-      --muted: #6b6b6b;
-      --accent: #0d9488;
-      --card: #ffffff;
-      --border: #e5e5e5;
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --card: #f8fafc;
+      --text: #263238;
+      --muted: #64748b;
+      --heading: #1a5276;
+      --border: #e2e8f0;
+      --link: #1769aa;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #111111;
-        --fg: #e5e5e5;
-        --muted: #999999;
-        --accent: #2dd4bf;
-        --card: #1a1a1a;
-        --border: #2a2a2a;
+        --bg: #121820;
+        --card: #1c2733;
+        --text: #e2e8f0;
+        --muted: #a0aec0;
+        --heading: #7db9e8;
+        --border: #334155;
+        --link: #90caf9;
       }
     }
 
     * {
-      margin: 0;
-      padding: 0;
       box-sizing: border-box;
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI',
-        Roboto, sans-serif;
+      margin: 0;
+      padding: 24px 16px;
       background: var(--bg);
-      color: var(--fg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
       line-height: 1.7;
-      padding: 40px 20px 80px;
     }
 
-    .container {
-      max-width: 720px;
+    main {
+      max-width: 760px;
       margin: 0 auto;
+      padding: 28px;
+      background: var(--bg);
+    }
+
+    h1, h2 {
+      color: var(--heading);
+      line-height: 1.3;
     }
 
     h1 {
-      font-size: 2rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-    }
-
-    .subtitle {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 40px;
-      padding-bottom: 20px;
-      border-bottom: 1px solid var(--border);
+      margin-top: 0;
+      font-size: 30px;
     }
 
     h2 {
-      font-size: 1.2rem;
-      font-weight: 600;
-      color: var(--accent);
-      margin-top: 32px;
+      margin-top: 30px;
+      font-size: 21px;
+    }
+
+    p, li {
       margin-bottom: 12px;
-    }
-
-    p,
-    li {
-      font-size: 0.95rem;
-      color: var(--fg);
-      margin-bottom: 12px;
-    }
-
-    ul {
-      padding-left: 24px;
-      margin-bottom: 16px;
-    }
-
-    li {
-      margin-bottom: 8px;
     }
 
     a {
-      color: var(--accent);
-      text-decoration: none;
+      color: var(--link);
+      overflow-wrap: anywhere;
     }
 
-    a:hover {
-      text-decoration: underline;
+    .updated {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 28px;
     }
 
-    .footer {
-      margin-top: 48px;
-      padding-top: 20px;
+    .notice {
+      padding: 16px;
+      margin: 20px 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--card);
+    }
+
+    .version {
+      padding: 14px 16px;
+      margin: 14px 0;
+      border-left: 4px solid var(--heading);
+      background: var(--card);
+      border-radius: 4px;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
       border-top: 1px solid var(--border);
       color: var(--muted);
-      font-size: 0.85rem;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 12px;
+      }
+
+      main {
+        padding: 18px 12px;
+      }
+
+      h1 {
+        font-size: 25px;
+      }
     }
   </style>
 </head>
 
 <body>
-  <div class="container">
+<main>
+  <h1>Privacy Policy – Al-Quran</h1>
 
-    <h1>Privacy Policy</h1>
+  <p class="updated">
+    Last updated: December 15, 2026
+  </p>
 
-    <p class="subtitle">
-      Last updated: December 15, 2026
-    </p>
+  <p>
+    This Privacy Policy explains how the Al-Quran mobile application
+    ("the App") handles information when you use it. We aim to respect
+    your privacy and explain clearly how location information, locally
+    stored information and third-party services are used.
+  </p>
 
+  <h2>1. Information and Permissions</h2>
+
+  <p>
+    The App may access the following information or device permissions
+    to provide its features:
+  </p>
+
+  <ul>
+    <li>
+      <strong>Location:</strong> Used to determine your location for
+      prayer-time calculations and, in version 12, to obtain a
+      city or country name.
+    </li>
+    <li>
+      <strong>App preferences and bookmarks:</strong> Settings,
+      bookmarks, reading progress and prayer settings may be stored
+      locally on your device.
+    </li>
+    <li>
+      <strong>Internet access:</strong> Used to retrieve Quran-related
+      content, Islamic resources and recitation audio from external
+      services.
+    </li>
+  </ul>
+
+  <p>
+    The App does not require users to create an account.
+  </p>
+
+  <h2>2. Location Information and Processing</h2>
+
+  <p>
+    Location access is used to support prayer-time functionality.
+    You can deny location permission; however, automatic location-based
+    prayer-time functionality may then be unavailable or require manual
+    location settings.
+  </p>
+
+  <div class="version">
+    <strong>Version 12 – Previous production release</strong>
     <p>
-      Al-Quran ("we", "our", or "us") is committed to protecting
-      your privacy. This Privacy Policy explains how information
-      is handled when you use our mobile application Al-Quran
-      (the "App").
+      In version 12, after obtaining a device location with the
+      appropriate Android permission, the App uses Android's
+      reverse-geocoding functionality to obtain a city or country name.
+      This operation sends the latitude and longitude to the device's
+      geocoding provider.
     </p>
-
-    <h2>1. Information We Collect</h2>
-
     <p>
-      The App uses the following information to provide its features:
+      On devices using Google Mobile Services, the provider may be
+      Google's geocoding service. Other Android devices may use a
+      different device or manufacturer-provided geocoding service.
     </p>
-
-    <ul>
-      <li>
-        <strong>Approximate Location:</strong>
-        The App may access your device's approximate location
-        to calculate prayer times for your area. Location
-        coordinates are processed locally on your device and
-        are not transmitted to external servers by the App.
-      </li>
-
-      <li>
-        <strong>User Preferences:</strong>
-        Settings such as language, theme, and prayer calculation
-        method are stored locally on your device.
-      </li>
-
-      <li>
-        <strong>Bookmarks and Reading Progress:</strong>
-        Your Quran bookmarks and reading progress are stored
-        locally on your device.
-      </li>
-    </ul>
-
     <p>
-      The App does not require users to create an account.
+      The returned city or country information is used to display
+      the location in the App. The App's version 12 implementation
+      does not establish how long the external geocoding provider
+      retains the coordinates or related request information.
     </p>
-
-    <h2>2. How We Use Your Information</h2>
-
-    <p>
-      Information stored or processed locally is used exclusively to:
-    </p>
-
-    <ul>
-      <li>
-        Calculate and display prayer times based on your
-        approximate location.
-      </li>
-
-      <li>
-        Remember your language, theme, prayer calculation
-        method, and other preferences.
-      </li>
-
-      <li>
-        Save your Quran bookmarks and reading progress.
-      </li>
-
-      <li>
-        Provide the App's functionality and improve your
-        user experience.
-      </li>
-    </ul>
-
-    <p>
-      Location calculations are performed on your device.
-      The App does not send your GPS coordinates to its
-      external content services.
-    </p>
-
-    <h2>3. Data Storage and Security</h2>
-
-    <p>
-      User preferences, bookmarks, and reading progress
-      are stored locally on your device.
-    </p>
-
-    <p>
-      Approximate location coordinates used for prayer-time
-      calculations are processed on-device and are not
-      transmitted to external servers by the App.
-    </p>
-
-    <p>
-      The App does not operate its own remote database or
-      cloud account system for storing your personal information.
-    </p>
-
-    <p>
-      We take reasonable measures to protect information
-      handled by the App. However, no method of electronic
-      storage can be guaranteed to be completely secure.
-    </p>
-
-    <h2>4. Data Retention and Deletion</h2>
-
-    <p>
-      Location coordinates used for prayer-time calculations
-      are processed locally and are not transmitted to external
-      servers by the App.
-    </p>
-
-    <p>
-      User preferences, bookmarks, reading progress, and
-      prayer settings may remain stored on your device until
-      you delete them or clear the App's data.
-    </p>
-
-    <p>
-      You can remove locally stored information by using the
-      App's available reset functionality or clearing the
-      App's data through your Android device settings.
-    </p>
-
-    <h2>5. Third-Party Services</h2>
-
-    <p>
-      The App connects to external services to retrieve
-      certain content and provide its features.
-    </p>
-
-    <ul>
-      <li>
-        <strong>Rasikh API:</strong>
-        Used to retrieve Quran-related content, Tafseer,
-        Hadith, and Duas.
-      </li>
-
-      <li>
-        <strong>Ummah API:</strong>
-        Used to retrieve supported Islamic content,
-        including the Names of Allah and other available resources.
-      </li>
-
-      <li>
-        <strong>EveryAyah:</strong>
-        Used to retrieve Quran recitation audio.
-      </li>
-    </ul>
-
-    <p>
-      When the App connects to these services, standard
-      network information, such as your IP address and
-      request information, may be processed by the
-      relevant service providers.
-    </p>
-
-    <p>
-      The App does not intentionally include your GPS
-      coordinates or prayer-location settings in these requests.
-    </p>
-
-    <p>
-      We do not integrate advertising SDKs, analytics SDKs,
-      or tracking technologies.
-    </p>
-
-    <p>
-      For information about how these external services
-      handle network information, please refer to their
-      respective privacy policies.
-    </p>
-
-    <h2>6. Children's Privacy</h2>
-
-    <p>
-      The App is suitable for users of all ages.
-    </p>
-
-    <p>
-      We do not knowingly collect personal information
-      from children under 13. The App does not require
-      account registration or submission of personal information.
-    </p>
-
-    <h2>7. Changes to This Privacy Policy</h2>
-
-    <p>
-      We may update this Privacy Policy from time to time
-      to reflect changes to the App or applicable requirements.
-    </p>
-
-    <p>
-      Any updates will be published on this page, together
-      with a revised "Last updated" date.
-    </p>
-
-    <p>
-      We encourage users to review this policy periodically.
-    </p>
-
-    <h2>8. Contact Us</h2>
-
-    <p>
-      If you have any questions or concerns about this
-      Privacy Policy, please contact us:
-    </p>
-
-    <p>
-      <a href="mailto:tariqm80.dev@gmail.com">
-        tariqm80.dev@gmail.com
-      </a>
-    </p>
-
-    <div class="footer">
-      <p>
-        &copy; 2026 Al-Quran. All rights reserved.
-      </p>
-    </div>
-
   </div>
+
+  <div class="version">
+    <strong>Updated release – After the location fix</strong>
+    <p>
+      In the updated release, the reverse-geocoding request has been
+      removed. Location coordinates are processed locally on the device
+      for prayer-time calculations. The App does not intentionally send
+      GPS coordinates or prayer-location settings to its Quran content,
+      Islamic content or audio services.
+    </p>
+    <p>
+      The updated release uses approximate location permission for
+      location-based prayer-time functionality. Location processing
+      remains subject to the permission granted by the user.
+    </p>
+  </div>
+
+  <h2>3. Local Storage and Data Retention</h2>
+
+  <p>
+    The App stores certain information locally on your device to
+    support its features. This may include:
+  </p>
+
+  <ul>
+    <li>Prayer-time settings and saved location coordinates.</li>
+    <li>Bookmarks and reading progress.</li>
+    <li>App preferences and other saved settings.</li>
+  </ul>
+
+  <p>
+    This information is stored in the App's local storage. The App
+    does not operate its own user account database or cloud database
+    for these settings.
+  </p>
+
+  <p>
+    Android device backup functionality may include some locally
+    stored App data, depending on the device, Android backup settings
+    and the backup service enabled by the user.
+  </p>
+
+  <p>
+    Locally stored information generally remains on the device until
+    it is deleted by the user, the App's data is cleared, or the App
+    is uninstalled. Device backups may have separate retention
+    arrangements.
+  </p>
+
+  <h2>4. Third-Party Services</h2>
+
+  <p>
+    The App uses external services to provide Quran-related content,
+    Islamic resources and recitation audio. These include:
+  </p>
+
+  <ul>
+    <li>
+      <strong>Rasikh API:</strong> Used for Quran-related content,
+      Tafseer, Hadith and Duas.
+      <br>
+      <a href="https://api.rasikh.ai/" target="_blank"
+         rel="noopener noreferrer">Rasikh API</a>
+    </li>
+
+    <li>
+      <strong>Ummah API:</strong> Used for Islamic content, including
+      Allah's 99 Names and other Islamic resources.
+      <br>
+      <a href="https://ummahapi.com/api/docs" target="_blank"
+         rel="noopener noreferrer">Ummah API documentation</a>
+    </li>
+
+    <li>
+      <strong>EveryAyah:</strong> Used to provide Quran recitation audio.
+      <br>
+      <a href="https://everyayah.com/" target="_blank"
+         rel="noopener noreferrer">EveryAyah</a>
+    </li>
+  </ul>
+
+  <p>
+    When the App communicates with these services, they may receive
+    standard network information required to handle requests, such as
+    IP addresses, connection information and request details.
+  </p>
+
+  <p>
+    The App does not intentionally include GPS coordinates or saved
+    prayer-location settings in requests to these Quran content,
+    Islamic content or audio services.
+  </p>
+
+  <p>
+    Version 12's Android reverse-geocoding operation is separate from
+    these content services. Please refer to the relevant device
+    geocoding provider's privacy information for details about its
+    handling of geocoding requests.
+  </p>
+
+  <p>
+    We do not include advertising, analytics or crash-reporting SDKs
+    in the App.
+  </p>
+
+  <p>
+    Third-party services operate under their own privacy policies
+    and data-handling practices. We encourage users to review those
+    policies where appropriate.
+  </p>
+
+  <h2>5. Data Security</h2>
+
+  <p>
+    We take reasonable measures to protect information handled by
+    the App. Locally stored settings remain subject to the security
+    of your device and its operating system.
+  </p>
+
+  <p>
+    Network communications with external services depend on the
+    security measures implemented by those services. No method of
+    electronic storage or transmission can be guaranteed to be
+    completely secure.
+  </p>
+
+  <h2>6. Children's Privacy</h2>
+
+  <p>
+    The App is intended for a general audience. It does not require
+    account registration or ask users to submit personal information
+    directly through the App.
+  </p>
+
+  <p>
+    We do not knowingly collect personal information directly from
+    children. If you believe that information has been submitted
+    to us improperly, please contact us.
+  </p>
+
+  <h2>7. Your Choices</h2>
+
+  <ul>
+    <li>
+      You can control location permission through your Android
+      device settings.
+    </li>
+    <li>
+      You can clear the App's locally stored data through Android
+      settings.
+    </li>
+    <li>
+      You can uninstall the App to remove its locally stored data,
+      subject to any separate device backup.
+    </li>
+  </ul>
+
+  <h2>8. Changes to This Privacy Policy</h2>
+
+  <p>
+    We may update this Privacy Policy when the App's features,
+    services or data practices change. Any changes will be published
+    on this page with an updated revision date.
+  </p>
+
+  <h2>9. Contact Us</h2>
+
+  <p>
+    If you have questions or concerns about this Privacy Policy,
+    please contact us:
+  </p>
+
+  <p>
+    <strong>Email:</strong>
+    <a href="mailto:tariqm80.dev@gmail.com">
+      tariqm80.dev@gmail.com
+    </a>
+  </p>
+
+  <footer>
+    © 2026 Al-Quran. All rights reserved.
+  </footer>
+</main>
 </body>
 </html>
