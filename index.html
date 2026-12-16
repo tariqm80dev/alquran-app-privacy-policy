@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -124,17 +124,18 @@
 
 <body>
 <main>
+
   <h1>Privacy Policy – Al-Quran</h1>
 
   <p class="updated">
-    Last updated: December 15, 2026
+    Last updated: December 16, 2026
   </p>
 
   <p>
     This Privacy Policy explains how the Al-Quran mobile application
     ("the App") handles information when you use it. We aim to respect
     your privacy and explain clearly how location information, locally
-    stored information and third-party services are used.
+    stored information, search queries and third-party services are used.
   </p>
 
   <h2>1. Information and Permissions</h2>
@@ -146,9 +147,8 @@
 
   <ul>
     <li>
-      <strong>Location:</strong> Used to determine your location for
-      prayer-time calculations and, in version 12, to obtain a
-      city or country name.
+      <strong>Location:</strong> Used to determine your approximate
+      location for prayer-time functionality.
     </li>
     <li>
       <strong>App preferences and bookmarks:</strong> Settings,
@@ -156,60 +156,75 @@
       locally on your device.
     </li>
     <li>
+      <strong>Search queries:</strong> Text entered into Hadith and
+      Asma-ul-Husna search features may be transmitted to the relevant
+      external API providers to retrieve matching results.
+    </li>
+    <li>
       <strong>Internet access:</strong> Used to retrieve Quran-related
-      content, Islamic resources and recitation audio from external
-      services.
+      content, Islamic resources and recitation audio from external services.
     </li>
   </ul>
 
   <p>
-    The App does not require users to create an account.
+    The App does not require users to create an account or log in.
   </p>
 
   <h2>2. Location Information and Processing</h2>
 
   <p>
     Location access is used to support prayer-time functionality.
-    You can deny location permission; however, automatic location-based
-    prayer-time functionality may then be unavailable or require manual
-    location settings.
+    You can deny or revoke location permission through Android settings.
+    Without location permission, automatic location-based prayer-time
+    functionality may be unavailable or require manual location settings.
   </p>
 
   <div class="version">
-    <strong>Version 12 – Previous production release</strong>
+    <strong>Version 13 – Previous production release</strong>
+
     <p>
-      In version 12, after obtaining a device location with the
-      appropriate Android permission, the App uses Android's
+      In version 13, after obtaining a device location with the
+      appropriate Android permission, the App used Android's
       reverse-geocoding functionality to obtain a city or country name.
-      This operation sends the latitude and longitude to the device's
-      geocoding provider.
+      This operation could transmit latitude and longitude coordinates
+      to the device's geocoding provider.
     </p>
+
     <p>
       On devices using Google Mobile Services, the provider may be
       Google's geocoding service. Other Android devices may use a
       different device or manufacturer-provided geocoding service.
     </p>
+
     <p>
-      The returned city or country information is used to display
-      the location in the App. The App's version 12 implementation
-      does not establish how long the external geocoding provider
-      retains the coordinates or related request information.
+      The returned city or country information was used to display
+      the location in the App. The App's implementation did not
+      establish how long the external geocoding provider retained
+      the coordinates or related request information.
     </p>
   </div>
 
   <div class="version">
-    <strong>Updated release – After the location fix</strong>
+    <strong>Updated release – Location fix</strong>
+
     <p>
-      In the updated release, the reverse-geocoding request has been
-      removed. Location coordinates are processed locally on the device
-      for prayer-time calculations. The App does not intentionally send
-      GPS coordinates or prayer-location settings to its Quran content,
-      Islamic content or audio services.
+      A location-processing change has been made in the updated
+      application source code. The reverse-geocoding request has
+      been removed.
     </p>
+
     <p>
-      The updated release uses approximate location permission for
-      location-based prayer-time functionality. Location processing
-      remains subject to the permission granted by the user.
+      In the corrected release, location coordinates are processed
+      locally on the device for prayer-time calculations. The App
+      does not intentionally send GPS coordinates or saved prayer
+      location settings to its Quran content, Islamic content or
+      audio services.
+    </p>
+
+    <p>
+      This change will apply to users after the corrected release
+      becomes available and is installed. Previous production
+      versions may continue to have the behavior described above.
     </p>
   </div>
 
@@ -290,8 +305,8 @@
   </p>
 
   <p>
-    Version 12's Android reverse-geocoding operation is separate from
-    these content services. Please refer to the relevant device
+    Version 13's Android reverse-geocoding operation was separate
+    from these content services. Please refer to the relevant device
     geocoding provider's privacy information for details about its
     handling of geocoding requests.
   </p>
@@ -307,7 +322,90 @@
     policies where appropriate.
   </p>
 
-  <h2>5. Data Security</h2>
+  <h2>5. In-App Search History and Search Queries</h2>
+
+  <p>
+    The App provides search functionality for Hadith and
+    Asma-ul-Husna. When users use these search features, the
+    search text may be transmitted to the relevant external
+    API provider to retrieve matching results.
+  </p>
+
+  <div class="version">
+    <strong>Hadith Search – Rasikh API</strong>
+
+    <p>
+      When a user submits a Hadith search, the search text is
+      transmitted to the Rasikh API to retrieve matching results.
+    </p>
+
+    <p>
+      According to Rasikh's privacy policy, search-related information
+      may be retained for up to 90 days and used to improve its search
+      services. Some Roman Urdu search text may also be processed
+      using Google Gemini services for language conversion and
+      related search improvements.
+    </p>
+
+    <p>
+      Privacy policy:
+      <a href="https://rasikh.ai/en/privacy" target="_blank"
+         rel="noopener noreferrer">Rasikh Privacy Policy</a>
+    </p>
+  </div>
+
+  <div class="version">
+    <strong>Asma-ul-Husna Search – Ummah API</strong>
+
+    <p>
+      When a user's local search does not find a matching result,
+      the search text may be transmitted to the Ummah API to
+      retrieve matching Names of Allah.
+    </p>
+
+    <p>
+      According to Ummah API's privacy policy, API requests may
+      involve standard request information, including IP address,
+      user agent and request details. Its policy does not clearly
+      establish whether search query parameters are retained or
+      specify an exact retention period for them.
+    </p>
+
+    <p>
+      Privacy policy:
+      <a href="https://ummahapi.com/privacy" target="_blank"
+         rel="noopener noreferrer">Ummah API Privacy Policy</a>
+    </p>
+  </div>
+
+  <p><strong>Search Data Handling</strong></p>
+
+  <ul>
+    <li>
+      Search requests are made when users use the relevant
+      search features.
+    </li>
+    <li>
+      The App does not require users to create an account.
+    </li>
+    <li>
+      The App does not maintain a persistent local search-history
+      database.
+    </li>
+    <li>
+      Search results and certain search-related data may be
+      cached temporarily in the App's memory.
+    </li>
+    <li>
+      External API providers may process and retain search-related
+      information according to their own privacy policies.
+    </li>
+    <li>
+      Users can choose whether to use these search features.
+    </li>
+  </ul>
+
+  <h2>6. Data Security</h2>
 
   <p>
     We take reasonable measures to protect information handled by
@@ -322,7 +420,7 @@
     completely secure.
   </p>
 
-  <h2>6. Children's Privacy</h2>
+  <h2>7. Children's Privacy</h2>
 
   <p>
     The App is intended for a general audience. It does not require
@@ -336,12 +434,16 @@
     to us improperly, please contact us.
   </p>
 
-  <h2>7. Your Choices</h2>
+  <h2>8. Your Choices</h2>
 
   <ul>
     <li>
       You can control location permission through your Android
       device settings.
+    </li>
+    <li>
+      You can choose whether to use the Hadith and Asma-ul-Husna
+      search features.
     </li>
     <li>
       You can clear the App's locally stored data through Android
@@ -353,7 +455,7 @@
     </li>
   </ul>
 
-  <h2>8. Changes to This Privacy Policy</h2>
+  <h2>9. Changes to This Privacy Policy</h2>
 
   <p>
     We may update this Privacy Policy when the App's features,
@@ -361,7 +463,7 @@
     on this page with an updated revision date.
   </p>
 
-  <h2>9. Contact Us</h2>
+  <h2>10. Contact Us</h2>
 
   <p>
     If you have questions or concerns about this Privacy Policy,
@@ -378,6 +480,8 @@
   <footer>
     © 2026 Al-Quran. All rights reserved.
   </footer>
+
 </main>
 </body>
 </html>
+```
